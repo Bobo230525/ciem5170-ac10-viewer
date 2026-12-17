@@ -1,0 +1,3113 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Building geometry bounding box",
+        "boundary_type": "building_bbox",
+        "source_type": "ifc_derived",
+        "global_id": "2yeSWdixz5hBpMywNJnu8J",
+        "node_id": "BOUNDARY-BUILDING-2yeSWdixz5hBpMywNJnu8J"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              43.0,
+              -2.0
+            ],
+            [
+              43.0,
+              17.0
+            ],
+            [
+              -1.0,
+              17.0
+            ],
+            [
+              -1.0,
+              -2.0
+            ],
+            [
+              43.0,
+              -2.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Site boundary",
+        "boundary_type": "site_boundary",
+        "source_type": "pass",
+        "global_id": null,
+        "node_id": "BOUNDARY-SITE"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -58.0,
+              -61.0
+            ],
+            [
+              -58.0,
+              77.0
+            ],
+            [
+              100.0,
+              77.0
+            ],
+            [
+              100.0,
+              -61.0
+            ],
+            [
+              -58.0,
+              -61.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "001",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3UEb2iq7D2tOgbX6Mufs$X",
+        "node_id": "3UEb2iq7D2tOgbX6Mufs$X"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.3,
+              2.3
+            ],
+            [
+              0.3,
+              6.7
+            ],
+            [
+              5.8999999999999995,
+              6.7
+            ],
+            [
+              5.8999999999999995,
+              2.3
+            ],
+            [
+              0.3,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "002",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "2xcLNHPon6VO6wB_n0EQLF",
+        "node_id": "2xcLNHPon6VO6wB_n0EQLF"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.1,
+              2.3
+            ],
+            [
+              6.1,
+              6.7
+            ],
+            [
+              11.899999999999999,
+              6.7
+            ],
+            [
+              11.899999999999999,
+              2.3
+            ],
+            [
+              6.1,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "003",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "2Hh$tXimL1_Aogi9jn1cZ4",
+        "node_id": "2Hh$tXimL1_Aogi9jn1cZ4"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.1,
+              2.3
+            ],
+            [
+              12.1,
+              6.7
+            ],
+            [
+              17.9,
+              6.7
+            ],
+            [
+              17.9,
+              2.3
+            ],
+            [
+              12.1,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "004",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "2sVpKMTdb3u8IUv50wOLpo",
+        "node_id": "2sVpKMTdb3u8IUv50wOLpo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              18.1,
+              2.3
+            ],
+            [
+              18.1,
+              6.7
+            ],
+            [
+              23.900000000000002,
+              6.7
+            ],
+            [
+              23.900000000000002,
+              2.3
+            ],
+            [
+              18.1,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "005",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0V74RtuUH1zQt_CcawQbBc",
+        "node_id": "0V74RtuUH1zQt_CcawQbBc"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.1,
+              2.3
+            ],
+            [
+              24.1,
+              6.7
+            ],
+            [
+              29.900000000000002,
+              6.7
+            ],
+            [
+              29.900000000000002,
+              2.3
+            ],
+            [
+              24.1,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "006",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0dXE$xLxz8MwbtYoTqJPiO",
+        "node_id": "0dXE$xLxz8MwbtYoTqJPiO"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.1,
+              2.299999999999999
+            ],
+            [
+              30.1,
+              13.7
+            ],
+            [
+              41.7,
+              13.7
+            ],
+            [
+              41.7,
+              2.299999999999999
+            ],
+            [
+              30.1,
+              2.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "007",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "2G3Zgh3YLFBxViczryC8tv",
+        "node_id": "2G3Zgh3YLFBxViczryC8tv"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.1,
+              9.299999999999999
+            ],
+            [
+              27.1,
+              13.7
+            ],
+            [
+              29.900000000000002,
+              13.7
+            ],
+            [
+              29.900000000000002,
+              9.299999999999999
+            ],
+            [
+              27.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "008",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "1pG7ErnqL79fYOSoJhY$mD",
+        "node_id": "1pG7ErnqL79fYOSoJhY$mD"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.0,
+              9.299999999999999
+            ],
+            [
+              24.0,
+              13.7
+            ],
+            [
+              26.9,
+              13.7
+            ],
+            [
+              26.9,
+              9.299999999999999
+            ],
+            [
+              24.0,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "009",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "1nsRm1QQb1xwWpzzFR7Ax3",
+        "node_id": "1nsRm1QQb1xwWpzzFR7Ax3"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.1,
+              9.299999999999999
+            ],
+            [
+              15.1,
+              13.7
+            ],
+            [
+              18.0,
+              13.7
+            ],
+            [
+              18.0,
+              9.299999999999999
+            ],
+            [
+              15.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "010",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "2NO$Il8fr1n8x3zsU1IoYc",
+        "node_id": "2NO$Il8fr1n8x3zsU1IoYc"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.1,
+              9.299999999999999
+            ],
+            [
+              12.1,
+              13.7
+            ],
+            [
+              14.899999999999999,
+              13.7
+            ],
+            [
+              14.899999999999999,
+              9.299999999999999
+            ],
+            [
+              12.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "011",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3vTaz$m4D7Mw20Cj4ZCMEW",
+        "node_id": "3vTaz$m4D7Mw20Cj4ZCMEW"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.1,
+              9.299999999999999
+            ],
+            [
+              9.1,
+              13.7
+            ],
+            [
+              11.899999999999999,
+              13.7
+            ],
+            [
+              11.899999999999999,
+              9.299999999999999
+            ],
+            [
+              9.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "012",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "29dtO28k16G9baf14UO37j",
+        "node_id": "29dtO28k16G9baf14UO37j"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.1,
+              9.299999999999999
+            ],
+            [
+              6.1,
+              13.7
+            ],
+            [
+              8.899999999999999,
+              13.7
+            ],
+            [
+              8.899999999999999,
+              9.299999999999999
+            ],
+            [
+              6.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "013",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3YOWN6kp53UhVDk7gccfjD",
+        "node_id": "3YOWN6kp53UhVDk7gccfjD"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.1000000000000005,
+              9.299999999999999
+            ],
+            [
+              3.1000000000000005,
+              13.7
+            ],
+            [
+              5.9,
+              13.7
+            ],
+            [
+              5.9,
+              9.299999999999999
+            ],
+            [
+              3.1000000000000005,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "014",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "25NDKbpWH5r94ho13fJMeb",
+        "node_id": "25NDKbpWH5r94ho13fJMeb"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.3,
+              9.299999999999999
+            ],
+            [
+              0.3,
+              13.7
+            ],
+            [
+              2.9,
+              13.7
+            ],
+            [
+              2.9,
+              9.299999999999999
+            ],
+            [
+              0.3,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "015",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3cjnMny5DF0g1J6kKZWO4Y",
+        "node_id": "3cjnMny5DF0g1J6kKZWO4Y"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.3000000000000007,
+              7.0
+            ],
+            [
+              0.3000000000000007,
+              9.0
+            ],
+            [
+              18.0,
+              9.0
+            ],
+            [
+              18.0,
+              7.0
+            ],
+            [
+              0.3000000000000007,
+              7.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "017",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "2Zmi8kumn3P9N9wBPT48lG",
+        "node_id": "2Zmi8kumn3P9N9wBPT48lG"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.0,
+              7.0
+            ],
+            [
+              24.0,
+              9.0
+            ],
+            [
+              29.9,
+              9.0
+            ],
+            [
+              29.9,
+              7.0
+            ],
+            [
+              24.0,
+              7.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "016",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3Gz7u_d1P7IA35Wmtg48Rc",
+        "node_id": "3Gz7u_d1P7IA35Wmtg48Rc"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              18.3,
+              7.0
+            ],
+            [
+              18.3,
+              15.7
+            ],
+            [
+              23.700000000000003,
+              15.7
+            ],
+            [
+              23.700000000000003,
+              7.0
+            ],
+            [
+              18.3,
+              7.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "101",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3EN96kdYDB2OOGjNLp8e86",
+        "node_id": "3EN96kdYDB2OOGjNLp8e86"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.3,
+              2.3
+            ],
+            [
+              0.3,
+              6.7
+            ],
+            [
+              2.9,
+              6.7
+            ],
+            [
+              2.9,
+              2.3
+            ],
+            [
+              0.3,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "102",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "1_Evy7T$DCiwLgTMLHCRoe",
+        "node_id": "1_Evy7T$DCiwLgTMLHCRoe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.1,
+              2.3
+            ],
+            [
+              3.1,
+              6.7
+            ],
+            [
+              8.9,
+              6.7
+            ],
+            [
+              8.9,
+              2.3
+            ],
+            [
+              3.1,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "103",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3eQ_MQ5er5UeRXq4xxAoKl",
+        "node_id": "3eQ_MQ5er5UeRXq4xxAoKl"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.1,
+              2.3
+            ],
+            [
+              9.1,
+              6.7
+            ],
+            [
+              14.899999999999999,
+              6.7
+            ],
+            [
+              14.899999999999999,
+              2.3
+            ],
+            [
+              9.1,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "116",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3KaloR8018sAKZVwuYVbSu",
+        "node_id": "3KaloR8018sAKZVwuYVbSu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.3000000000000007,
+              7.0
+            ],
+            [
+              0.3000000000000007,
+              9.0
+            ],
+            [
+              18.0,
+              9.0
+            ],
+            [
+              18.0,
+              7.0
+            ],
+            [
+              0.3000000000000007,
+              7.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "115",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "03hhkFXKT4RPFNu5rDrZPL",
+        "node_id": "03hhkFXKT4RPFNu5rDrZPL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.3000000000000007,
+              9.299999999999999
+            ],
+            [
+              0.3000000000000007,
+              13.7
+            ],
+            [
+              5.9,
+              13.7
+            ],
+            [
+              5.9,
+              9.299999999999999
+            ],
+            [
+              0.3000000000000007,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "113",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "1oKaKV7Wz8IOJ10cA1PGWP",
+        "node_id": "1oKaKV7Wz8IOJ10cA1PGWP"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.1,
+              9.299999999999999
+            ],
+            [
+              15.1,
+              13.7
+            ],
+            [
+              18.0,
+              13.7
+            ],
+            [
+              18.0,
+              9.299999999999999
+            ],
+            [
+              15.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "112",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3j5r$vfHT3JfqUfpdRoXnP",
+        "node_id": "3j5r$vfHT3JfqUfpdRoXnP"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.0,
+              9.299999999999999
+            ],
+            [
+              24.0,
+              13.7
+            ],
+            [
+              26.9,
+              13.7
+            ],
+            [
+              26.9,
+              9.299999999999999
+            ],
+            [
+              24.0,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "111",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3t8qjHTuTAigDlC1x7D16b",
+        "node_id": "3t8qjHTuTAigDlC1x7D16b"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.1,
+              9.299999999999999
+            ],
+            [
+              27.1,
+              13.7
+            ],
+            [
+              29.900000000000002,
+              13.7
+            ],
+            [
+              29.900000000000002,
+              9.299999999999999
+            ],
+            [
+              27.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "105",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "1DxredyET5bf_85HZe8$FO",
+        "node_id": "1DxredyET5bf_85HZe8$FO"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.0,
+              2.3
+            ],
+            [
+              24.0,
+              6.7
+            ],
+            [
+              32.9,
+              6.7
+            ],
+            [
+              32.9,
+              2.3
+            ],
+            [
+              24.0,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "110",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "2ED0MLfrf17BXIsuJYCs7R",
+        "node_id": "2ED0MLfrf17BXIsuJYCs7R"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.1,
+              9.299999999999999
+            ],
+            [
+              30.1,
+              13.7
+            ],
+            [
+              32.9,
+              13.7
+            ],
+            [
+              32.9,
+              9.299999999999999
+            ],
+            [
+              30.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "109",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "1loQAAB191MA5YmsaMJHkI",
+        "node_id": "1loQAAB191MA5YmsaMJHkI"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              33.1,
+              9.299999999999999
+            ],
+            [
+              33.1,
+              13.7
+            ],
+            [
+              35.9,
+              13.7
+            ],
+            [
+              35.9,
+              9.299999999999999
+            ],
+            [
+              33.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "108",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3Xu6SpY4vC89stuKlMWE2n",
+        "node_id": "3Xu6SpY4vC89stuKlMWE2n"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.1,
+              9.299999999999999
+            ],
+            [
+              36.1,
+              13.7
+            ],
+            [
+              38.9,
+              13.7
+            ],
+            [
+              38.9,
+              9.299999999999999
+            ],
+            [
+              36.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "107",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3yAAZZ86j388XApaG$h1X6",
+        "node_id": "3yAAZZ86j388XApaG$h1X6"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.1,
+              9.299999999999999
+            ],
+            [
+              39.1,
+              13.7
+            ],
+            [
+              41.7,
+              13.7
+            ],
+            [
+              41.7,
+              9.299999999999999
+            ],
+            [
+              39.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "106",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3$FatfHY1Cg9apAMwbKPN8",
+        "node_id": "3$FatfHY1Cg9apAMwbKPN8"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              33.1,
+              2.3
+            ],
+            [
+              33.1,
+              6.7
+            ],
+            [
+              41.7,
+              6.7
+            ],
+            [
+              41.7,
+              2.3
+            ],
+            [
+              33.1,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "118",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0_TtqXcOrDbeTXyb5q0Uxb",
+        "node_id": "0_TtqXcOrDbeTXyb5q0Uxb"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.000000000000004,
+              7.0
+            ],
+            [
+              24.000000000000004,
+              9.0
+            ],
+            [
+              41.7,
+              9.0
+            ],
+            [
+              41.7,
+              7.0
+            ],
+            [
+              24.000000000000004,
+              7.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "117",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "1RP4kkhTDFJuLugWfrM_1s",
+        "node_id": "1RP4kkhTDFJuLugWfrM_1s"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              18.3,
+              0.2999999999999989
+            ],
+            [
+              18.3,
+              15.7
+            ],
+            [
+              23.700000000000003,
+              15.7
+            ],
+            [
+              23.700000000000003,
+              0.2999999999999989
+            ],
+            [
+              18.3,
+              0.2999999999999989
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "104",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "25QUQJ9jHAFengkpc9N7GR",
+        "node_id": "25QUQJ9jHAFengkpc9N7GR"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.1,
+              2.3
+            ],
+            [
+              15.1,
+              6.7
+            ],
+            [
+              18.0,
+              6.7
+            ],
+            [
+              18.0,
+              2.3
+            ],
+            [
+              15.1,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "114",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0jhU4VZ6XCxee3pjfx5VMh",
+        "node_id": "0jhU4VZ6XCxee3pjfx5VMh"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.1,
+              9.299999999999999
+            ],
+            [
+              6.1,
+              13.7
+            ],
+            [
+              14.9,
+              13.7
+            ],
+            [
+              14.9,
+              9.299999999999999
+            ],
+            [
+              6.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "220",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "25CC32yK130ALlKsnej9JW",
+        "node_id": "25CC32yK130ALlKsnej9JW"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.3000000000000007,
+              7.0
+            ],
+            [
+              0.3000000000000007,
+              9.0
+            ],
+            [
+              18.0,
+              9.0
+            ],
+            [
+              18.0,
+              7.0
+            ],
+            [
+              0.3000000000000007,
+              7.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "214",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "37pP75EaP1axQNg3rWc_WT",
+        "node_id": "37pP75EaP1axQNg3rWc_WT"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.1,
+              9.299999999999999
+            ],
+            [
+              15.1,
+              13.7
+            ],
+            [
+              18.0,
+              13.7
+            ],
+            [
+              18.0,
+              9.299999999999999
+            ],
+            [
+              15.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "213",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0f6kjO4cnBngLgZgtaoBTE",
+        "node_id": "0f6kjO4cnBngLgZgtaoBTE"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.0,
+              9.299999999999999
+            ],
+            [
+              24.0,
+              13.7
+            ],
+            [
+              26.9,
+              13.7
+            ],
+            [
+              26.9,
+              9.299999999999999
+            ],
+            [
+              24.0,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "222",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3XJSZHVdLFTQTPYNfhA6a2",
+        "node_id": "3XJSZHVdLFTQTPYNfhA6a2"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.000000000000004,
+              7.0
+            ],
+            [
+              24.000000000000004,
+              9.0
+            ],
+            [
+              41.7,
+              9.0
+            ],
+            [
+              41.7,
+              7.0
+            ],
+            [
+              24.000000000000004,
+              7.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "211",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "1AW8GAtUnEYB9XPWOUYKK5",
+        "node_id": "1AW8GAtUnEYB9XPWOUYKK5"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.099999999999998,
+              9.299999999999999
+            ],
+            [
+              30.099999999999998,
+              13.7
+            ],
+            [
+              32.9,
+              13.7
+            ],
+            [
+              32.9,
+              9.299999999999999
+            ],
+            [
+              30.099999999999998,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "221",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0uPiF9LkPAqeB8f54Uy3_C",
+        "node_id": "0uPiF9LkPAqeB8f54Uy3_C"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              18.3,
+              7.0
+            ],
+            [
+              18.3,
+              15.7
+            ],
+            [
+              23.700000000000003,
+              15.7
+            ],
+            [
+              23.700000000000003,
+              7.0
+            ],
+            [
+              18.3,
+              7.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "207",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "24vVAUYDH2SetutQQsZBMv",
+        "node_id": "24vVAUYDH2SetutQQsZBMv"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              33.1,
+              2.3
+            ],
+            [
+              33.1,
+              6.7
+            ],
+            [
+              41.7,
+              6.7
+            ],
+            [
+              41.7,
+              2.3
+            ],
+            [
+              33.1,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "206",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "2goaA6RR92B9xducYbaQVU",
+        "node_id": "2goaA6RR92B9xducYbaQVU"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.1,
+              2.3
+            ],
+            [
+              27.1,
+              6.7
+            ],
+            [
+              32.9,
+              6.7
+            ],
+            [
+              32.9,
+              2.3
+            ],
+            [
+              27.1,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "210",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0i4GPkF$j1$P1_N4yoKfHm",
+        "node_id": "0i4GPkF$j1$P1_N4yoKfHm"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              33.1,
+              9.299999999999999
+            ],
+            [
+              33.1,
+              13.7
+            ],
+            [
+              35.9,
+              13.7
+            ],
+            [
+              35.9,
+              9.299999999999999
+            ],
+            [
+              33.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "219",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "2Yd3UbuHLF0P7Q5pq$wqrF",
+        "node_id": "2Yd3UbuHLF0P7Q5pq$wqrF"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.3,
+              9.299999999999999
+            ],
+            [
+              0.3,
+              13.7
+            ],
+            [
+              2.9,
+              13.7
+            ],
+            [
+              2.9,
+              9.299999999999999
+            ],
+            [
+              0.3,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "218",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "1GtYUXG753_h6i4vKAf46v",
+        "node_id": "1GtYUXG753_h6i4vKAf46v"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.1,
+              9.299999999999999
+            ],
+            [
+              3.1,
+              13.7
+            ],
+            [
+              5.9,
+              13.7
+            ],
+            [
+              5.9,
+              9.299999999999999
+            ],
+            [
+              3.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "217",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0VWZeARNT8IAUcPL5OoYiA",
+        "node_id": "0VWZeARNT8IAUcPL5OoYiA"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.1000000000000005,
+              9.299999999999999
+            ],
+            [
+              6.1000000000000005,
+              13.7
+            ],
+            [
+              8.9,
+              13.7
+            ],
+            [
+              8.9,
+              9.299999999999999
+            ],
+            [
+              6.1000000000000005,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "216",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0K6ICBa1zCjvUnsy8qMIRC",
+        "node_id": "0K6ICBa1zCjvUnsy8qMIRC"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.1,
+              9.299999999999999
+            ],
+            [
+              9.1,
+              13.7
+            ],
+            [
+              11.899999999999999,
+              13.7
+            ],
+            [
+              11.899999999999999,
+              9.299999999999999
+            ],
+            [
+              9.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "215",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3kV3mGMIX3BvUw5dL_lJVg",
+        "node_id": "3kV3mGMIX3BvUw5dL_lJVg"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.1,
+              9.299999999999999
+            ],
+            [
+              12.1,
+              13.7
+            ],
+            [
+              14.899999999999999,
+              13.7
+            ],
+            [
+              14.899999999999999,
+              9.299999999999999
+            ],
+            [
+              12.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "204",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "1yZQvqj15Ab8eMXDuz85Dy",
+        "node_id": "1yZQvqj15Ab8eMXDuz85Dy"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              18.099999999999998,
+              2.3
+            ],
+            [
+              18.099999999999998,
+              6.7
+            ],
+            [
+              23.9,
+              6.7
+            ],
+            [
+              23.9,
+              2.3
+            ],
+            [
+              18.099999999999998,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "201",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0uC7OD3$5F7v$zL3aaoEig",
+        "node_id": "0uC7OD3$5F7v$zL3aaoEig"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.3000000000000007,
+              2.3
+            ],
+            [
+              0.3000000000000007,
+              6.7
+            ],
+            [
+              5.9,
+              6.7
+            ],
+            [
+              5.9,
+              2.3
+            ],
+            [
+              0.3000000000000007,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "208",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "2E2TaOnqD0chpbuH8tXCpW",
+        "node_id": "2E2TaOnqD0chpbuH8tXCpW"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.1,
+              9.299999999999999
+            ],
+            [
+              39.1,
+              13.7
+            ],
+            [
+              41.7,
+              13.7
+            ],
+            [
+              41.7,
+              9.299999999999999
+            ],
+            [
+              39.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "202",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3shuyF_Yb7yu2P$QLB2s8G",
+        "node_id": "3shuyF_Yb7yu2P$QLB2s8G"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.1000000000000005,
+              2.3
+            ],
+            [
+              6.1000000000000005,
+              6.7
+            ],
+            [
+              11.9,
+              6.7
+            ],
+            [
+              11.9,
+              2.3
+            ],
+            [
+              6.1000000000000005,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "203",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0UiHARbFzF1RT4g_GKem_B",
+        "node_id": "0UiHARbFzF1RT4g_GKem_B"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.099999999999998,
+              2.3
+            ],
+            [
+              12.099999999999998,
+              6.7
+            ],
+            [
+              17.9,
+              6.7
+            ],
+            [
+              17.9,
+              2.3
+            ],
+            [
+              12.099999999999998,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "209",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "1LVv$xQpj6k8KE6pcNlDDU",
+        "node_id": "1LVv$xQpj6k8KE6pcNlDDU"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.1,
+              9.299999999999999
+            ],
+            [
+              36.1,
+              13.7
+            ],
+            [
+              38.9,
+              13.7
+            ],
+            [
+              38.9,
+              9.299999999999999
+            ],
+            [
+              36.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "212",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "1a3ixYyUn0QO4HWUYKN$4p",
+        "node_id": "1a3ixYyUn0QO4HWUYKN$4p"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.1,
+              9.299999999999999
+            ],
+            [
+              27.1,
+              13.7
+            ],
+            [
+              29.900000000000002,
+              13.7
+            ],
+            [
+              29.900000000000002,
+              9.299999999999999
+            ],
+            [
+              27.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "205",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3iSzpa9d93jhTDB7hG0QBW",
+        "node_id": "3iSzpa9d93jhTDB7hG0QBW"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.1,
+              2.3
+            ],
+            [
+              24.1,
+              6.7
+            ],
+            [
+              26.900000000000002,
+              6.7
+            ],
+            [
+              26.900000000000002,
+              2.3
+            ],
+            [
+              24.1,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "313",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3M3dydUxH2hR7Uvg9QNhS$",
+        "node_id": "3M3dydUxH2hR7Uvg9QNhS$"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.0,
+              9.299999999999999
+            ],
+            [
+              24.0,
+              13.7
+            ],
+            [
+              26.9,
+              13.7
+            ],
+            [
+              26.9,
+              9.299999999999999
+            ],
+            [
+              24.0,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "314",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0jh6L39QvEQu8mVKX3j43f",
+        "node_id": "0jh6L39QvEQu8mVKX3j43f"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.1,
+              9.299999999999999
+            ],
+            [
+              15.1,
+              13.7
+            ],
+            [
+              18.0,
+              13.7
+            ],
+            [
+              18.0,
+              9.299999999999999
+            ],
+            [
+              15.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "320",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3gYFdGsxTBa9PFlMvRAaiF",
+        "node_id": "3gYFdGsxTBa9PFlMvRAaiF"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.3000000000000007,
+              7.0
+            ],
+            [
+              0.3000000000000007,
+              9.0
+            ],
+            [
+              18.0,
+              9.0
+            ],
+            [
+              18.0,
+              7.0
+            ],
+            [
+              0.3000000000000007,
+              7.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "301",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3zaEFaiGrF1ftyFPQrOe_i",
+        "node_id": "3zaEFaiGrF1ftyFPQrOe_i"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.3,
+              2.3
+            ],
+            [
+              0.3,
+              6.7
+            ],
+            [
+              5.8999999999999995,
+              6.7
+            ],
+            [
+              5.8999999999999995,
+              2.3
+            ],
+            [
+              0.3,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "302",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "2lebmw3XD9w9PIIn4HKbwh",
+        "node_id": "2lebmw3XD9w9PIIn4HKbwh"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.1,
+              2.3
+            ],
+            [
+              6.1,
+              6.7
+            ],
+            [
+              11.899999999999999,
+              6.7
+            ],
+            [
+              11.899999999999999,
+              2.3
+            ],
+            [
+              6.1,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "303",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "09m2tgyfr9UfikvrKFMkeD",
+        "node_id": "09m2tgyfr9UfikvrKFMkeD"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.1,
+              2.3
+            ],
+            [
+              12.1,
+              6.7
+            ],
+            [
+              17.9,
+              6.7
+            ],
+            [
+              17.9,
+              2.3
+            ],
+            [
+              12.1,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "304",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0dc6ovxJLDww6sjSpu_cfN",
+        "node_id": "0dc6ovxJLDww6sjSpu_cfN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              18.1,
+              2.3
+            ],
+            [
+              18.1,
+              6.7
+            ],
+            [
+              23.900000000000002,
+              6.7
+            ],
+            [
+              23.900000000000002,
+              2.3
+            ],
+            [
+              18.1,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "305",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0U5AcnRYX7aw$OIZXqMUaR",
+        "node_id": "0U5AcnRYX7aw$OIZXqMUaR"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.1,
+              2.3
+            ],
+            [
+              24.1,
+              6.7
+            ],
+            [
+              29.900000000000002,
+              6.7
+            ],
+            [
+              29.900000000000002,
+              2.3
+            ],
+            [
+              24.1,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "319",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3i9iiZlcT5eQkuRPP$TrLS",
+        "node_id": "3i9iiZlcT5eQkuRPP$TrLS"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.3,
+              9.299999999999999
+            ],
+            [
+              0.3,
+              13.7
+            ],
+            [
+              2.9,
+              13.7
+            ],
+            [
+              2.9,
+              9.299999999999999
+            ],
+            [
+              0.3,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "318",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "1jJ7opRcX6uevup8Hnq0$2",
+        "node_id": "1jJ7opRcX6uevup8Hnq0$2"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.1000000000000005,
+              9.299999999999999
+            ],
+            [
+              3.1000000000000005,
+              13.7
+            ],
+            [
+              5.9,
+              13.7
+            ],
+            [
+              5.9,
+              9.299999999999999
+            ],
+            [
+              3.1000000000000005,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "317",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "30oDtenHrAwuYDgWTayiN$",
+        "node_id": "30oDtenHrAwuYDgWTayiN$"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.1,
+              9.299999999999999
+            ],
+            [
+              6.1,
+              13.7
+            ],
+            [
+              8.899999999999999,
+              13.7
+            ],
+            [
+              8.899999999999999,
+              9.299999999999999
+            ],
+            [
+              6.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "316",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3$PC9MkEH1Ex24UD3VHyzP",
+        "node_id": "3$PC9MkEH1Ex24UD3VHyzP"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.1,
+              9.299999999999999
+            ],
+            [
+              9.1,
+              13.7
+            ],
+            [
+              11.899999999999999,
+              13.7
+            ],
+            [
+              11.899999999999999,
+              9.299999999999999
+            ],
+            [
+              9.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "315",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0Veunyhgf7QxfJXezc1Ydu",
+        "node_id": "0Veunyhgf7QxfJXezc1Ydu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.1,
+              9.299999999999999
+            ],
+            [
+              12.1,
+              13.7
+            ],
+            [
+              14.899999999999999,
+              13.7
+            ],
+            [
+              14.899999999999999,
+              9.299999999999999
+            ],
+            [
+              12.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "306",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "1vWhxAiTL1RR3r4R3eC2Vv",
+        "node_id": "1vWhxAiTL1RR3r4R3eC2Vv"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.099999999999998,
+              2.3
+            ],
+            [
+              30.099999999999998,
+              6.7
+            ],
+            [
+              35.9,
+              6.7
+            ],
+            [
+              35.9,
+              2.3
+            ],
+            [
+              30.099999999999998,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "307",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3uvYP4OyH5ufyPIMbZD86h",
+        "node_id": "3uvYP4OyH5ufyPIMbZD86h"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.1,
+              2.3
+            ],
+            [
+              36.1,
+              6.7
+            ],
+            [
+              41.7,
+              6.7
+            ],
+            [
+              41.7,
+              2.3
+            ],
+            [
+              36.1,
+              2.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "312",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0oB0YIgnPE49CsBpGIdxOR",
+        "node_id": "0oB0YIgnPE49CsBpGIdxOR"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.1,
+              9.299999999999999
+            ],
+            [
+              27.1,
+              13.7
+            ],
+            [
+              29.900000000000002,
+              13.7
+            ],
+            [
+              29.900000000000002,
+              9.299999999999999
+            ],
+            [
+              27.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "311",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3jurQKaejCqgtlRMQvYO$h",
+        "node_id": "3jurQKaejCqgtlRMQvYO$h"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.099999999999998,
+              9.299999999999999
+            ],
+            [
+              30.099999999999998,
+              13.7
+            ],
+            [
+              32.9,
+              13.7
+            ],
+            [
+              32.9,
+              9.299999999999999
+            ],
+            [
+              30.099999999999998,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "310",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "1I4mvNGj58VPS4IqdvGDOQ",
+        "node_id": "1I4mvNGj58VPS4IqdvGDOQ"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              33.1,
+              9.299999999999999
+            ],
+            [
+              33.1,
+              13.7
+            ],
+            [
+              35.9,
+              13.7
+            ],
+            [
+              35.9,
+              9.299999999999999
+            ],
+            [
+              33.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "309",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3BlfjPTqH1qeG63Yox0pCX",
+        "node_id": "3BlfjPTqH1qeG63Yox0pCX"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.1,
+              9.299999999999999
+            ],
+            [
+              36.1,
+              13.7
+            ],
+            [
+              38.9,
+              13.7
+            ],
+            [
+              38.9,
+              9.299999999999999
+            ],
+            [
+              36.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "308",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "1qHIiTcLf7zwz3pTXujZ3t",
+        "node_id": "1qHIiTcLf7zwz3pTXujZ3t"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.1,
+              9.299999999999999
+            ],
+            [
+              39.1,
+              13.7
+            ],
+            [
+              41.7,
+              13.7
+            ],
+            [
+              41.7,
+              9.299999999999999
+            ],
+            [
+              39.1,
+              9.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "321",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "2mSYEw1YLDvhMYvUr3eREJ",
+        "node_id": "2mSYEw1YLDvhMYvUr3eREJ"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              18.3,
+              7.0
+            ],
+            [
+              18.3,
+              15.7
+            ],
+            [
+              23.700000000000003,
+              15.7
+            ],
+            [
+              23.700000000000003,
+              7.0
+            ],
+            [
+              18.3,
+              7.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "322",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3CXBDjcSTES8AedjLKSfJe",
+        "node_id": "3CXBDjcSTES8AedjLKSfJe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.000000000000004,
+              7.0
+            ],
+            [
+              24.000000000000004,
+              9.0
+            ],
+            [
+              41.7,
+              9.0
+            ],
+            [
+              41.7,
+              7.0
+            ],
+            [
+              24.000000000000004,
+              7.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "401",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "2_rG4oliv3CxmStpGPieup",
+        "node_id": "2_rG4oliv3CxmStpGPieup"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              18.3,
+              2.299999999999999
+            ],
+            [
+              18.3,
+              15.7
+            ],
+            [
+              23.700000000000003,
+              15.7
+            ],
+            [
+              23.700000000000003,
+              2.299999999999999
+            ],
+            [
+              18.3,
+              2.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "403",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "3txvJd9V1BPhyU$48F$mnF",
+        "node_id": "3txvJd9V1BPhyU$48F$mnF"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.3000000000000007,
+              2.299999999999999
+            ],
+            [
+              0.3000000000000007,
+              13.7
+            ],
+            [
+              18.0,
+              13.7
+            ],
+            [
+              18.0,
+              2.299999999999999
+            ],
+            [
+              0.3000000000000007,
+              2.299999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "402",
+        "boundary_type": "space",
+        "source_type": "ifc_derived",
+        "global_id": "0jbV$RErb7o9P7rp7ALEd$",
+        "node_id": "0jbV$RErb7o9P7rp7ALEd$"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.000000000000004,
+              2.299999999999999
+            ],
+            [
+              24.000000000000004,
+              13.7
+            ],
+            [
+              41.7,
+              13.7
+            ],
+            [
+              41.7,
+              2.299999999999999
+            ],
+            [
+              24.000000000000004,
+              2.299999999999999
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
